@@ -1,10 +1,10 @@
 # ============================================================
 # STEP 1: Your Identity (required)
 # ============================================================
-name: "Richard Feynman"
+name: "WiCoLS Lab"
 title: "Professor of Physics"
 institution: "California Institute of Technology"
-email: richard@university.edu
+email: raghunandan.rao@iitgn.ac.in
 photo: headshot.jpg  # place your photo in images/
 
 # ============================================================
