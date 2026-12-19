@@ -6,11 +6,19 @@
   from _config.yml; the first matching form wins.
 {% endcomment %}
 {% assign ref = reference %}
+{% comment %}A running Jekyll server may still have the previous CSL cached.{% endcomment %}
+{% if entry.type == 'patent' and entry.number and entry.year %}
+  {% unless ref contains 'U.S. Patent' %}
+    {% capture year_text %}{{ entry.year }}.{% endcapture %}
+    {% capture patent_text %}U.S. Patent {{ entry.number }}, {{ entry.year }}.{% endcapture %}
+    {% assign ref = ref | replace: year_text, patent_text %}
+  {% endunless %}
+{% endif %}
 {% if site.scholar.last_name and site.scholar.first_name %}
   {% assign bolded = false %}
   {% for first in site.scholar.first_name %}
     {% unless bolded %}
-      {% capture me %}{{ site.scholar.last_name }}, {{ first }}{% endcapture %}
+      {% capture me %}{{ first }} {{ site.scholar.last_name }}{% endcapture %}
       {% if ref contains me %}
         {% capture me_bold %}<b>{{ me }}</b>{% endcapture %}
         {% assign ref = ref | replace: me, me_bold %}
@@ -46,7 +54,7 @@
     {% if has_pdf %}<a href="{{ entry.file | prepend: '/papers/' | relative_url }}" target="_blank" class="btn-pill btn-pdf">PDF</a>{% endif %}
     {% if arxiv_id and arxiv_id != "" %}<a href="https://arxiv.org/abs/{{ arxiv_id }}" target="_blank" class="btn-pill btn-arxiv">arXiv</a>{% endif %}
     {% if entry.doi and entry.doi != arxiv_id %}<a href="https://doi.org/{{ entry.doi }}" target="_blank" class="btn-pill btn-doi">DOI</a>{% endif %}
-    {% if entry.url %}<a href="{{ entry.url }}" target="_blank" class="btn-pill btn-link">Link</a>{% endif %}
+    {% if entry.url %}<a href="{{ entry.url }}" target="_blank" class="btn-pill btn-link">{% if entry.type == "patent" %}{{ entry.number }}{% elsif entry.url contains "ieeexplore.ieee.org" %}IEEE Xplore{% else %}Link{% endif %}</a>{% endif %}
     {% if entry.code %}<a href="{{ entry.code }}" target="_blank" class="btn-pill btn-code">Code</a>{% endif %}
     {% if entry.slides %}<a href="{{ entry.slides }}" target="_blank" class="btn-pill btn-slides">Slides</a>{% endif %}
     {% if entry.video %}<a href="{{ entry.video }}" target="_blank" class="btn-pill btn-video">Video</a>{% endif %}

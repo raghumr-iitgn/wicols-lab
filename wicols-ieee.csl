@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<style xmlns="http://purl.org/net/xbiblio/csl" class="in-text" version="1.0" default-locale="en-US" page-range-format="expanded">
+  <info>
+    <title>WiCoLS IEEE bibliography</title>
+    <id>https://raghumr-iitgn.github.io/wicols-lab/wicols-ieee.csl</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+  </info>
+  <locale xml:lang="en">
+    <style-options punctuation-in-quote="true"/>
+  </locale>
+  <citation>
+    <layout prefix="[" suffix="]" delimiter=", "><text variable="citation-number"/></layout>
+  </citation>
+  <bibliography>
+    <layout suffix=".">
+      <group delimiter=", ">
+        <names variable="author">
+          <name initialize-with=". " and="text" delimiter-precedes-last="contextual"/>
+        </names>
+        <text variable="title" quotes="true"/>
+        <choose>
+          <if type="paper-conference">
+            <text variable="container-title" prefix="in " font-style="italic"/>
+          </if>
+          <else-if type="patent">
+            <!-- BibTeX-Ruby maps the patent number to the CSL issue field. -->
+            <text variable="issue" prefix="U.S. Patent "/>
+          </else-if>
+          <else>
+            <text variable="container-title" font-style="italic"/>
+            <text variable="volume" prefix="vol. "/>
+            <text variable="issue" prefix="no. "/>
+          </else>
+        </choose>
+        <group delimiter=" ">
+          <label variable="page" form="short"/>
+          <text variable="page"/>
+        </group>
+        <date variable="issued"><date-part name="year"/></date>
+      </group>
+    </layout>
+  </bibliography>
+</style>

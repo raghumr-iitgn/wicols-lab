@@ -11,7 +11,7 @@ email: raghunandan.rao@iitgn.ac.in
 # STEP 2: Your Links (optional -- leave blank to hide an icon)
 # ============================================================
 links:
-  google_scholar: "https://scholar.google.com/citations?user=B7vSqZsAAAAJ"
+  google_scholar: "https://scholar.google.com/citations?user=yrj1MFQAAAAJ"
   github: "https://github.com/"
   # researchgate: "https://www.researchgate.net/"
   orcid: ""
@@ -62,9 +62,9 @@ nav_pages:
 # Your name is bolded in the publication list. Write it exactly as it
 # appears in the rendered list ("Last, F. M."); list the longest form first.
 scholar:
-  last_name: Feynman
-  first_name: ["R. P.", "R."]
-  style: citesty
+  last_name: Rao
+  first_name: ["R. M.", "R."]
+  style: wicols-ieee
   locale: en
   source: /assets/
   bibliography: ref.bib

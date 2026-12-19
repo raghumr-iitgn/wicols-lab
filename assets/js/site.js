@@ -79,12 +79,10 @@
       var entries = document.querySelectorAll('[data-pub-searchable]');
 
       entries.forEach(function (entry) {
-        if (!query) {
-          entry.style.display = '';
-          return;
-        }
-        var text = entry.textContent.toLowerCase();
-        entry.style.display = text.includes(query) ? '' : 'none';
+        // The list item owns the citation number and row spacing.
+        var row = entry.closest('li') || entry;
+        var matches = !query || entry.textContent.toLowerCase().includes(query);
+        row.style.display = matches ? '' : 'none';
       });
     });
   }

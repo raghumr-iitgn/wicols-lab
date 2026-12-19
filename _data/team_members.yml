@@ -1,7 +1,61 @@
-# Replace this sample with one entry per member. Photos are relative to images/.
-# Optional links: website, scholar, github.
-- name: "Sample profile"
-  photo: placeholder.svg
-  info: "PhD student"
-  research: "Wireless localization"
-  email: "student@example.org"
+# Leave research and website blank to hide them. Use a full URL including https://.
+# Other optional fields: photo (relative to images/), email, scholar, github.
+- name: Suvrajit Ghosh
+  group: Graduate Students
+  info: Ph.D. in EE (jointly with Sravan Sagi at ISRO-SAC)
+  research: Antenna Design for Satellite Systems
+  website: ""
+
+- name: Jashuwa Mydam
+  group: Graduate Students
+  info: Ph.D. in EE (jointly with Milind Mahajan at ISRO-SAC)
+  research: Antenna Design for Satellite Systems
+  website: ""
+
+- name: Amit K. Yadav 
+  group: Graduate Students
+  info: M.Tech in EE (jointly with Firooz B. Saghezchi at RWTH-Aachen)
+  research: Resource Allocation for Beyond-5G MU-MIMO Networks
+  website: ""
+
+- name: Vikash K. Sinha
+  group: Graduate Students
+  info: M.Tech in EE
+  research: PHY-Layer Design for Non-Terrestrial Networks
+  website: ""
+
+- name: Animesh Sharma
+  group: Graduate Students
+  info: Ph.D. in EE (jointly with Nithin V. George at IITGN)
+  research: Array Processing
+  website: ""
+
+- name: Anik Saha
+  group: Graduate Students
+  info: Ph.D. in EE (jointly with Subash C. Bera at ISRO-SAC)
+  research: PHY-Layer Design for Non-Terrestrial Networks
+  website: ""
+
+- name: Amitkumar Anand Sinha
+  group: Graduate Students
+  info: Ph.D. in AI (jointly with Ashish K. Shukla at ISRO-SAC)
+  research: PNT Design using NavIC Constellation
+  website: ""
+
+- name: Pavitr Chandwani
+  group: Undergraduate Students
+  info: B.Tech in EE (Fall 2026)
+  research: Doppler-Aided Positioning using LEO Satellites
+  website: ""
+
+- name: Yada Sairam
+  group: Undergraduate Students
+  info: B.Tech in EE (Fall 2026)
+  research: Doppler Pre-Compensation in LEO-OFDM Uplink
+  website: ""
+
+- name: Mayank Kumbhat
+  group: Undergraduate Students
+  info: B.Tech in EE (Fall 2026)
+  research: Enhancing Range Resolution of Multi-Band OFDM-ISAC Waveforms
+  website: ""
