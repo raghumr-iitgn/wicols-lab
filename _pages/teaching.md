@@ -6,17 +6,24 @@ permalink: /teaching/
 
 # Teaching
 
-{% if site.data.teaching.size > 0 %}
-<div class="section-card" markdown="0">
-<ul class="teaching-list">
-{% for course in site.data.teaching %}
-<li>
-<strong>{{ course.course }}</strong>{% if course.title %}: {{ course.title }}{% endif %}{% if course.term %} ({{ course.term }}){% endif %}{% if course.role %}, {{ course.role }}{% endif %}{% if course.url %} &middot; <a href="{{ course.url }}">Link</a>{% endif %}
-{% if course.description %}<br><span class="text-muted">{{ course.description }}</span>{% endif %}
-</li>
-{% endfor %}
-</ul>
-</div>
-{% else %}
-<p class="text-muted">No courses listed yet. Add entries to <code>_data/teaching.yml</code>.</p>
-{% endif %}
+## Current Semester
+
+- **ES 116 – Principles of Electrical Engineering** (UG)\
+  Lab Instructor and Tutor
+- **EE 341 – Communication Systems** (UG)\
+  Tutor
+- **EE 666 – Fundamentals of Wireless Localization** (PG)\
+  Instructor
+
+## Previous Semesters
+
+- **EE 341 – Communication Systems** (UG)\
+  Instructor and Tutor · Spring 2026
+- **EE 666 – Fundamentals of Wireless Localization** (PG)\
+  Instructor · Spring 2026
+- **EE 663 – Advanced Wireless Communications** (PG)\
+  Instructor · Fall 2025
+- **EE 663 – Advanced Wireless Communications** (PG)\
+  Instructor · Fall 2026
+
+UG = Undergraduate · PG = Postgraduate · UG/PG = Both levels
