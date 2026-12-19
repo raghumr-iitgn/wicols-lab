@@ -17,6 +17,10 @@
 .home-content {
   min-width: 0;
 
+  > p {
+    max-width: none;
+  }
+
   h3:first-child {
     margin-top: 0;
   }
