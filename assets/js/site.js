@@ -34,6 +34,23 @@
     });
   }
 
+  var researchNav = document.querySelector('.research-nav');
+  if (researchNav) {
+    function closeResearch(event) {
+      if (!researchNav.contains(event.target) || (event.type === 'click' && event.target.closest('a'))) {
+        researchNav.open = false;
+      }
+    }
+    document.addEventListener('click', closeResearch);
+    document.addEventListener('focusin', closeResearch);
+    researchNav.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && researchNav.open) {
+        researchNav.open = false;
+        researchNav.querySelector('summary').focus();
+      }
+    });
+  }
+
   // ----- Dark Mode Toggle -----
 
   var toggle = document.getElementById('darkModeToggle');

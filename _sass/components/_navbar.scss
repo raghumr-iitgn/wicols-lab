@@ -87,6 +87,31 @@
   }
 }
 
+.research-nav {
+  position: relative;
+
+  summary { cursor: pointer; list-style: none; }
+  summary::-webkit-details-marker { display: none; }
+  [aria-current="page"] { color: var(--accent) !important; }
+}
+
+.research-options {
+  padding-left: var(--space-4);
+
+  @media (min-width: 768px) {
+    position: absolute;
+    z-index: 1;
+    top: 100%;
+    left: 0;
+    min-width: 9rem;
+    padding: var(--space-1);
+    background: var(--bs-body-bg);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, .12);
+  }
+}
+
 // Mobile menu
 .navbar-toggler {
   border: 1px solid var(--border-color);

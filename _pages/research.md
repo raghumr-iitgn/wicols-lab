@@ -1,10 +1,10 @@
 ---
-title: "Research"
+title: "Current Research"
 layout: page
 permalink: /research/
 ---
 
-# Research
+# Current Research
 
 ## Wireless Communications
 
