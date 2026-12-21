@@ -122,7 +122,7 @@ We proposed a mathematical framework to harmonize spectral efficiency and covera
 </details>
 
 
-## Short-Range Radar Sensing
+## Short-Range Radar Localization and Sensing
 
 {% assign chart = '/images/research/Four_radar_schematic.png' | relative_url %}
 <div style="display: flow-root" markdown="1">
