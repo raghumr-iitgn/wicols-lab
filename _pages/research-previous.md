@@ -132,4 +132,20 @@ We proposed a mathematical framework to harmonize spectral efficiency and covera
 </a>
 </div>
 
+Short-range radar sensors have recently become cost-effective to permeate consumer electronic devices on an unprecedented scale. In this research, I developed short-range radar-based applications for mobile devices and TVs, based on millimeter-wave (mmWave) and ultrawideband (UWB) radars. Noteworthy applications include contactless vital sign estimation (respiration and heart-rate), gesture recognition, radar-based touch interaction on large display devices, and presence detection.
 </div>
+
+<details class="relevant-publications" markdown="0">
+<summary><strong>Relevant Publications</strong></summary>
+{% capture papers %}
+<ol class="mt-3">
+<li class="mb-2" style="max-width: none">{% reference US12791660B2 %}</li>
+<li class="mb-2" style="max-width: none">{% reference US12761722B2 %}</li>
+<li class="mb-2" style="max-width: none">{% reference US12541016B2 %}</li>
+<li class="mb-2" style="max-width: none">{% reference US12353638B2 %}</li>
+<li class="mb-2" style="max-width: none">{% reference US12313772B2 %}</li>
+<li class="mb-2" style="max-width: none">{% reference ieee10757951 %}</li>
+</ol>
+{% endcapture %}
+{{ papers | replace: 'R. M. Rao', '<strong>R. M. Rao</strong>' }}
+</details>
